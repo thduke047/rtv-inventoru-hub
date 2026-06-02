@@ -1,0 +1,6 @@
+{
+  "name": "RTV Inventory Hub",
+  "description": "Super Admin Panel for the RTV Inventory Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
